@@ -1,1 +1,2 @@
 https://tranquil-gumdrop-7f1cfd.netlify.app
+I dont want to use the name of netlify, provide a proper version of html 
